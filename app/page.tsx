@@ -840,8 +840,10 @@ export default function Home() {
               <div className="text-center pt-6">
                 <p className="text-stone-300 text-sm max-w-md mx-auto">
                   <strong className="text-amber-300">Inbegrepen:</strong>{" "}
-                  aperitief, huiswijn, bier &amp; frisdrank, koffie/thee en exclusieve cocktails &amp; sterkedrank à volonté.
-                  Kinderen 3–11j: halve prijs — onder 3j: gratis.
+                  aperitief, huiswijn, bier &amp; frisdrank, koffie/thee. Cocktails &amp; sterkedrank: supplement van €3 per stuk.
+                </p>
+                <p className="text-stone-300 text-sm max-w-md mx-auto mt-3">
+                  Kinderen 3–11 jaar: halve prijs. Kinderen onder 3 jaar: gratis.
                 </p>
                 <p className="mt-4 font-semibold text-amber-300">
                   Reserveren: <a href="tel:016888013" className="underline">016 888 013</a> of{" "}
