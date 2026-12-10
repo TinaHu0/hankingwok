@@ -840,7 +840,10 @@ export default function Home() {
               <div className="text-center pt-6">
                 <p className="text-stone-300 text-sm max-w-md mx-auto">
                   <strong className="text-amber-300">Inbegrepen:</strong>{" "}
-                  aperitief, huiswijn, bier &amp; frisdrank, koffie/thee. Cocktails &amp; sterkedrank: supplement van €3 per stuk.
+                  aperitief, huiswijn, bier &amp; frisdrank, koffie/thee.
+                </p>
+                <p className="text-stone-300 text-sm max-w-md mx-auto mt-1">
+                  Cocktails &amp; sterkedrank: supplement van €3 per stuk.
                 </p>
                 <p className="text-stone-300 text-sm max-w-md mx-auto mt-3">
                   Kinderen 3–11 jaar: halve prijs. Kinderen onder 3 jaar: gratis.
