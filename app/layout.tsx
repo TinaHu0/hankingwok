@@ -46,7 +46,7 @@ export function generateMetadata(): Metadata {
     return {
       title: "Kerst & Nieuwjaar Afhaalmenu 2026 | Han King Wok & Grill – Tielt-Winge",
       description:
-        "Bestel uw Kerst- en Nieuwjaarsmenu om mee te nemen bij Han King Wok & Grill in Tielt-Winge. Beschikbaar op 24/12, 25/12, 31/12 en 01/01 — €70 per menu voor 2 personen. Enkel telefonisch te bestellen: 016 888 013.",
+        "Bestel uw Kerst- en Nieuwjaarsmenu om mee te nemen bij Han King Wok & Grill in Tielt-Winge. Beschikbaar op 24/12, 25/12, 31/12 en 01/01 — €70 per menu voor 2 personen. Cadeaubonnen zijn ook verkrijgbaar. Enkel telefonisch te bestellen: 016 888 013.",
     };
   }
 
@@ -94,6 +94,15 @@ export default function RootLayout({
             availabilityEnds: end,
             description:
               "Soep, feestelijke hapjesmix, hoofdgerecht en dessert voor 2 personen. Beschikbaar op 24/12 avond, 25/12 hele dag, 31/12 avond en 01/01.",
+          },
+          {
+            "@type": "Offer",
+            name: "Cadeaubon Han King Wok & Grill",
+            priceCurrency: "EUR",
+            availabilityStarts: start,
+            availabilityEnds: end,
+            description:
+              "Cadeaubonnen zijn verkrijgbaar bij Han King Wok & Grill — ideaal als kerstcadeau.",
           },
         ],
       },

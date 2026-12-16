@@ -559,6 +559,7 @@ export default function Home() {
               <div className="bg-gradient-to-br from-amber-800 via-yellow-900 to-stone-900 text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl border border-amber-700/50 tracking-wide">
                 🎄 Open Tijdens Kerst en Nieuwjaar
                 <div className="text-amber-300 text-sm font-normal mt-1">Speciaal feestmenu beschikbaar</div>
+                <div className="text-amber-300 text-sm font-normal">Cadeaubon is verkrijgbaar</div>
               </div>
             </div>
           )}
