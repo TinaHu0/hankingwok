@@ -729,11 +729,11 @@ export default function Home() {
                   return (
                     <>
                       <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Woensdag & Donderdag (2u30)</span>
+                        <span>Woensdag & Donderdag</span>
                         <span className="text-amber-600 font-bold">€36,50</span>
                       </div>
                       <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Vr, Za, Zo & feestdagen (2u30)</span>
+                        <span>Vr, Za, Zo & feestdagen</span>
                         <span className="text-amber-600 font-bold">€38,50</span>
                       </div>
                     </>
@@ -757,11 +757,11 @@ export default function Home() {
                   return (
                     <>
                       <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Weekdagen (2u30)</span>
+                        <span>Weekdagen</span>
                         <span className="text-amber-600 font-bold">€52,00</span>
                       </div>
                       <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Weekend & feestdagen (2u30)</span>
+                        <span>Weekend & feestdagen</span>
                         <span className="text-amber-600 font-bold">€54,00</span>
                       </div>
                     </>
