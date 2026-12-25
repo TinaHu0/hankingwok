@@ -697,102 +697,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── MENU HIGHLIGHTS ── */}
-      <section id="menu" className="py-20 px-6 bg-stone-100">
-        <div className="max-w-5xl mx-auto reveal">
-          <h2 className="font-playfair text-3xl font-bold text-center mb-2">Onze Formules</h2>
-          <p className="text-center text-stone-500 mb-12">Voor elk moment het perfecte aanbod</p>
-          <div className="grid md:grid-cols-3 gap-6">
-
-            {/* Lunchbuffet */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
-              <h3 className="font-playfair text-xl font-bold">Lunchbuffet</h3>
-              <div>
-                <span className="text-2xl font-bold text-amber-600">€23,50</span>
-                <span className="text-stone-500 text-sm ml-2">per persoon</span>
-              </div>
-              <ul className="text-stone-600 text-sm leading-relaxed space-y-1">
-                <li>✓ Woensdag t/m zaterdag middag</li>
-                <li className="text-stone-400 text-xs italic">⚠ Zondag & feestdagen: dinerformule (geen lunchbuffet)</li>
-                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
-                <li>✓ Kinderen onder 3 jaar: gratis</li>
-              </ul>
-            </div>
-
-            {/* Diner Buffet */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
-              <h3 className="font-playfair text-xl font-bold">Diner Buffet</h3>
-              <div className="space-y-1">
-                {(() => {
-                  const d = new Date().getDay();
-                  const isWeekend = d===5||d===6||d===0||isBelgianHoliday(new Date());
-                  return (
-                    <>
-                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Woensdag & Donderdag</span>
-                        <span className="text-amber-600 font-bold">€36,50</span>
-                      </div>
-                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Vr, Za, Zo & feestdagen</span>
-                        <span className="text-amber-600 font-bold">€38,50</span>
-                      </div>
-                    </>
-                  );
-                })()}
-              </div>
-              <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
-              <p className="text-stone-400 text-xs italic">Op 24/12, 25/12, 31/12 en 01/01 geldt een apart feestmenu met eigen prijzen — zie Feestmenu verderop.</p>
-              <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
-                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
-                <li>✓ Kinderen onder 3 jaar: gratis</li>
-              </ul>
-            </div>
-
-            {/* All-in Diner */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
-              <h3 className="font-playfair text-xl font-bold">All-in Diner</h3>
-              <div className="space-y-1">
-                {(() => {
-                  const d = new Date().getDay();
-                  const isWeekend = d===5||d===6||d===0||isBelgianHoliday(new Date());
-                  return (
-                    <>
-                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Weekdagen</span>
-                        <span className="text-amber-600 font-bold">€52,00</span>
-                      </div>
-                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
-                        <span>Weekend & feestdagen</span>
-                        <span className="text-amber-600 font-bold">€54,00</span>
-                      </div>
-                    </>
-                  );
-                })()}
-              </div>
-              <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
-              <p className="text-stone-400 text-xs italic">Op 24/12, 25/12, 31/12 en 01/01 geldt een apart feestmenu met eigen prijzen — zie Feestmenu verderop.</p>
-              <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
-                <li>✓ 1 huisaperitief p.p.</li>
-                <li>✓ Frisdrank & water à volonté</li>
-                <li>✓ Huiswijn (wit, rood of rosé) — max. ½ fles p.p.</li>
-                <li>✓ Groot bier — max. 3 p.p.</li>
-                <li>✓ 1 koffie of thee p.p.</li>
-                <li>✓ Exclusieve sterkdrank & cocktail à volonté</li>
-                <li>✓ Diner & dessert à volonté</li>
-                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
-                <li>✓ Kinderen onder 3 jaar: gratis</li>
-                <li className="text-stone-400 text-xs italic pt-1">⚠ Alles ter plaatse te nuttigen — niet mee te nemen</li>
-              </ul>
-            </div>
-
-          </div>
-          <p className="text-center mt-8 text-stone-500">
-            Afhaalbestellingen? Bel{" "}
-            <a href="tel:016888013" className="text-amber-600 font-semibold">016 888 013</a>
-          </p>
-        </div>
-      </section>
-
       {/* ── FEESTMENU (15 nov – 2 jan only) ── */}
       {showFeestmenu && (
         <section className="relative py-20 px-6 overflow-hidden bg-[#0d0607]">
@@ -861,6 +765,102 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* ── MENU HIGHLIGHTS ── */}
+      <section id="menu" className="py-20 px-6 bg-stone-100">
+        <div className="max-w-5xl mx-auto reveal">
+          <h2 className="font-playfair text-3xl font-bold text-center mb-2">Onze Formules</h2>
+          <p className="text-center text-stone-500 mb-12">Voor elk moment het perfecte aanbod</p>
+          <div className="grid md:grid-cols-3 gap-6">
+
+            {/* Lunchbuffet */}
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
+              <h3 className="font-playfair text-xl font-bold">Lunchbuffet</h3>
+              <div>
+                <span className="text-2xl font-bold text-amber-600">€23,50</span>
+                <span className="text-stone-500 text-sm ml-2">per persoon</span>
+              </div>
+              <ul className="text-stone-600 text-sm leading-relaxed space-y-1">
+                <li>✓ Woensdag t/m zaterdag middag</li>
+                <li className="text-stone-400 text-xs italic">⚠ Zondag & feestdagen: dinerformule (geen lunchbuffet)</li>
+                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
+                <li>✓ Kinderen onder 3 jaar: gratis</li>
+              </ul>
+            </div>
+
+            {/* Diner Buffet */}
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
+              <h3 className="font-playfair text-xl font-bold">Diner Buffet</h3>
+              <div className="space-y-1">
+                {(() => {
+                  const d = new Date().getDay();
+                  const isWeekend = d===5||d===6||d===0||isBelgianHoliday(new Date());
+                  return (
+                    <>
+                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
+                        <span>Woensdag & Donderdag</span>
+                        <span className="text-amber-600 font-bold">€36,50</span>
+                      </div>
+                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
+                        <span>Vr, Za, Zo & feestdagen</span>
+                        <span className="text-amber-600 font-bold">€38,50</span>
+                      </div>
+                    </>
+                  );
+                })()}
+              </div>
+              <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
+              <p className="text-stone-400 text-xs italic">Op bepaalde feestdagen of speciale gelegenheden kunnen afwijkende prijzen en formules gelden — vraag ernaar bij reservatie.</p>
+              <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
+                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
+                <li>✓ Kinderen onder 3 jaar: gratis</li>
+              </ul>
+            </div>
+
+            {/* All-in Diner */}
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col gap-3 hover:shadow-md transition-shadow">
+              <h3 className="font-playfair text-xl font-bold">All-in Diner</h3>
+              <div className="space-y-1">
+                {(() => {
+                  const d = new Date().getDay();
+                  const isWeekend = d===5||d===6||d===0||isBelgianHoliday(new Date());
+                  return (
+                    <>
+                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${!isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
+                        <span>Weekdagen</span>
+                        <span className="text-amber-600 font-bold">€52,00</span>
+                      </div>
+                      <div className={`flex justify-between px-3 py-1 rounded-lg text-sm ${isWeekend?"bg-amber-100 border border-amber-400 font-bold":""}`}>
+                        <span>Weekend & feestdagen</span>
+                        <span className="text-amber-600 font-bold">€54,00</span>
+                      </div>
+                    </>
+                  );
+                })()}
+              </div>
+              <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
+              <p className="text-stone-400 text-xs italic">Op bepaalde feestdagen of speciale gelegenheden kunnen afwijkende prijzen en formules gelden — vraag ernaar bij reservatie.</p>
+              <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
+                <li>✓ 1 huisaperitief p.p.</li>
+                <li>✓ Frisdrank & water à volonté</li>
+                <li>✓ Huiswijn (wit, rood of rosé) — max. ½ fles p.p.</li>
+                <li>✓ Groot bier — max. 3 p.p.</li>
+                <li>✓ 1 koffie of thee p.p.</li>
+                <li>✓ Exclusieve sterkdrank & cocktail à volonté</li>
+                <li>✓ Diner & dessert à volonté</li>
+                <li>✓ Kinderen 3–11 jaar: halve prijs</li>
+                <li>✓ Kinderen onder 3 jaar: gratis</li>
+                <li className="text-stone-400 text-xs italic pt-1">⚠ Alles ter plaatse te nuttigen — niet mee te nemen</li>
+              </ul>
+            </div>
+
+          </div>
+          <p className="text-center mt-8 text-stone-500">
+            Afhaalbestellingen? Bel{" "}
+            <a href="tel:016888013" className="text-amber-600 font-semibold">016 888 013</a>
+          </p>
+        </div>
+      </section>
 
       {/* ── KERST MEENEMEN MENU (15 okt – 2 jan only) ── */}
       {showKerstMeenemen && (
