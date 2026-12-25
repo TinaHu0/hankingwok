@@ -741,6 +741,7 @@ export default function Home() {
                 })()}
               </div>
               <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
+              <p className="text-stone-400 text-xs italic">Op 24/12, 25/12, 31/12 en 01/01 geldt een apart feestmenu met eigen prijzen — zie Feestmenu verderop.</p>
               <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
                 <li>✓ Kinderen 3–11 jaar: halve prijs</li>
                 <li>✓ Kinderen onder 3 jaar: gratis</li>
@@ -769,6 +770,7 @@ export default function Home() {
                 })()}
               </div>
               <p className="text-stone-500 text-xs">De rij met uw huidige tarief is gemarkeerd</p>
+              <p className="text-stone-400 text-xs italic">Op 24/12, 25/12, 31/12 en 01/01 geldt een apart feestmenu met eigen prijzen — zie Feestmenu verderop.</p>
               <ul className="text-stone-600 text-sm leading-relaxed space-y-1 mt-1">
                 <li>✓ 1 huisaperitief p.p.</li>
                 <li>✓ Frisdrank & water à volonté</li>
